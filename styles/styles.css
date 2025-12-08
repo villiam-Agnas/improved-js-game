@@ -11,6 +11,7 @@ body {
     height: 100%;
     display: flex;
     flex-direction: column;
+    background-color: darkslategray;
 }
 
 .dealer-hand,
@@ -22,6 +23,8 @@ body {
     justify-content: space-around;
     flex-direction: row;
     flex-wrap: wrap;
+    display: none;
+    background-color: antiquewhite;
 
 }
 
@@ -30,12 +33,15 @@ body {
     border: 5px solid black;
     border-radius: 5px;
     margin: 6px;
+    display: none;
+    background-color: antiquewhite;
 }
 
 .play-area-wrapper {
     display: flex;
     flex-direction: column;
     flex: 1;
+    height: 70%;
 }
 
 .play-area {
@@ -45,7 +51,7 @@ body {
 }
 
 .play-info {
-    flex: 1;
+    flex-grow: 1;
     
 }
 
@@ -63,9 +69,17 @@ body {
     text-align: center;
     cursor: pointer;
     display: none;
+    background-color: antiquewhite;
 }
 
 .card {
+    width: 15%;
+    height: auto;   
+    margin: 16px;
+    border-radius: 5px;
+}
+
+.card-hidden {
     width: 15%;
     height: auto;   
     margin: 16px;
@@ -83,7 +97,8 @@ body {
 }
 
 .intro {
-    margin: 16px;
+    margin: 32px;
+    color: antiquewhite;  
 }
 
 .start {
@@ -91,6 +106,7 @@ body {
     border-radius: 5px;
     margin: 16px;
     cursor: pointer;
+    background-color: antiquewhite;
 }
 
 .coins {
@@ -98,4 +114,101 @@ body {
     border: 5px solid black;
     border-radius: 5px;
     margin: 16px;
+    display: none;
+    background-color: antiquewhite;
+}
+
+.bet-wrapper {
+    text-align: center;
+    border: 5px solid black;
+    border-radius: 5px;
+    margin: 16px;
+    margin-top: 50%;
+    display: none;
+    background-color: antiquewhite;
+}
+
+.bet-button {
+    border: 5px solid black;
+    border-radius: 5px;
+    margin: 16px;
+}
+
+.current-bet {
+    text-align: center;
+    font-size: 2rem;
+    display: none; 
+    color: antiquewhite; 
+}
+
+.play-again {
+    text-align: center;
+    border: 5px solid black;
+    border-radius: 5px;
+    margin: 16px;
+    margin-top: 50%;
+    display: none;
+    background-color: antiquewhite;
+}
+
+.yes,
+.no {
+    text-align: center;
+    border: 5px solid black;
+    border-radius: 5px;
+    margin: 16px;
+    display: inline-block;
+    min-width: 64px;   
+}
+
+.won {
+    display: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.lost {
+    display: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media screen and (min-width: 1025px) {
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .playing {
+        width: 70%;
+    }
+    
+    .play-area-wrapper {
+        height: auto;
+    }
+
+    .bet-wrapper {
+        margin-top: auto;
+    }
+
+    .play-again {
+        margin-top: auto;
+    }
+
+    .card {
+        width: 8%;
+        height: auto;   
+        margin: 16px;
+        border-radius: 5px;
+    }
+
+    .card-hidden {
+        width: 8%;
+        height: auto;   
+        margin: 16px;
+        border-radius: 5px;
+    }
+
 }

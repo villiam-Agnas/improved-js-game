@@ -9,25 +9,46 @@
     <script src="./scripts/js.js" defer></script>
 </head>
 <body>
-    <div class="dealer-hand"></div>
-    <div class="dealer-total"></div>
-    <div class="play-area-wrapper">
-        <div class="play-area">
-            <div class="play-info">
-                <div class="intro-wrapper">
-                    <div class="intro">Welcome to Villiam casino bigshot. Here we specialize in kinda Blackjack. Please take a seat at a table and start wasting....i mean earning some money. We play a different version of blackjack here, that means there is no splitting or doubling down. Since you are such a nice guy we will give you 1000JS coins to start gambling with. Your goal is to leave here with 5000 OR MORE JS COINS! If you manage to do that, You are a true winner. But if your amount of coins ever reach 0.....You will be swiftly kicked out of this fine establishment! GOOD LUCK!</div>
-                    <div class="start">Start Gambling!</div>
+    <div class="playing">
+        <div class="dealer-hand"></div>
+        <div class="dealer-total"></div>
+        <div class="play-area-wrapper">
+            <div class="play-area">
+                <div class="play-info">
+                    <div class="intro-wrapper">
+                        <div class="intro">Welcome to Villiam casino bigshot. Here we specialize in kinda Blackjack. Please take a seat at a table and start wasting....i mean earning some money. We play a different version of blackjack here, that means there is no splitting or doubling down. Since you are such a nice guy we will give you 1000JS coins to start gambling with. Your goal is to leave here with 5000 OR MORE JS COINS! If you manage to do that, You are a true winner. But if your amount of coins ever reach 0.....You will be swiftly kicked out of this fine establishment! GOOD LUCK!</div>
+                        <div class="start">Start Gambling!</div>
+                    </div>
+                    <div class="bet-wrapper">
+                        <div class="bet-text">Please place a bet!</div>
+                        <input type="number" class="bet-input">
+                        <div class="bet-button">Bet</div>
+                    </div>
+                    <div class="current-bet">
+                        <div class="current-bet-display"></div>
+                    </div>
+                    <div class="play-again">
+                        <div class="result"></div>
+                        <div class="play-again-text">Want to play again?</div>
+                        <div class="yes">Yes</div>
+                        <div class="no">No</div>
+                    </div>
                 </div>
-            </div>
-            <div class="coins"></div>
-            <div class="button-wrapper">
-                <div class="hit">HIT</div>
-                <div class="stand">STAND</div>
-
+                <div class="coins"></div>
             </div>
         </div>
+        <div class="player-total"></div>
+        <div class="player-hand"></div>
+        <div class="button-wrapper">
+            <div class="hit">HIT</div>
+            <div class="stand">STAND</div>
+        </div>
     </div>
-    <div class="player-total"></div>
-    <div class="player-hand"></div>
+    <div class="won">
+        <img src="./img/you-won.png" alt="You won the game" height="300px" width="auto">
+    </div>
+    <div class="lost">
+        <img src="./img/you-lost.png" alt="You lost the game" height="300px" width="auto">
+    </div>
 </body>
 </html>
